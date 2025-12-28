@@ -1,0 +1,36 @@
+[
+  {
+    "invoiceId": "INV-A-001",
+    "vendor": "Supplier GmbH",
+    "fields": {
+      "invoiceNumber": "INV-2024-001",
+      "invoiceDate": "15.01.2024",
+      "serviceDate": null,
+      "currency": null
+    },
+    "confidence": 0.55,
+    "rawText": "Rechnung\nRechnungsnr: INV-2024-001\nRechnungsdatum: 15.01.2024\nLeistungsdatum: 12.01.2024"
+  },
+  {
+    "invoiceId": "INV-A-002",
+    "vendor": "Supplier GmbH",
+    "fields": {
+      "invoiceNumber": "INV-2024-002",
+      "invoiceDate": "20.01.2024",
+      "serviceDate": null,
+      "currency": null
+    },
+    "confidence": 0.55,
+    "rawText": "Rechnung\nRechnungsnr: INV-2024-002\nRechnungsdatum: 20.01.2024\nLeistungsdatum: 18.01.2024"
+  },
+{
+  "invoiceId": "SAMPLE-001",
+  "vendor": "Supplier GmbH",
+  "fields": {
+    "invoiceNumber": "INV-1001",
+    "invoiceDate": "12.01.2024",
+    "serviceDate": null
+  },
+  "confidence": 0.52,
+  "rawText": "Rechnung\nRechnungsnr: INV-1001\nRechnungsdatum: 12.01.2024\nLeistungsdatum: 10.01.2024"
+}]

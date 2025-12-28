@@ -1,0 +1,13 @@
+[
+  {
+    "poNumber": "PO-A-051",
+    "vendor": "Supplier GmbH",
+    "items": [
+      {
+        "sku": "SERVICE",
+        "quantity": 1,
+        "price": 1000
+      }
+    ]
+  }
+]

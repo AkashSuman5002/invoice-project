@@ -1,0 +1,10 @@
+[
+  {
+    "invoiceId": "INV-A-001",
+    "vendor": "Supplier GmbH",
+    "correctionType": "SERVICE_DATE",
+    "key": "Leistungsdatum",
+    "value": "12.01.2024",
+    "approved": true
+  }
+]
